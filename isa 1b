@@ -1,0 +1,108 @@
+margin-bottom:15px;
+}
+.botao{
+margin-top:20px;
+padding:14px 28px;
+border:none;
+border-radius:10px;
+background:#3cb371;
+color:white;
+font-size:1rem;
+cursor:pointer;
+transition:0.3s;
+}
+.botao:hover{
+background:#2e8b57;
+transform:scale(1.05);
+}
+#linkVideo{
+display:none;
+margin-top:25px;
+padding:20px;
+background:#e8ffe8;
+border-radius:12px;
+animation:aparecer 1s;
+}
+#linkVideo a{
+color:#0066cc;
+font-weight:bold;
+text-decoration:none;
+word-break:break-all;
+}
+#linkVideo a:hover{
+text-decoration:underline;
+}
+footer{
+background:#2e8b57;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+@keyframes aparecer{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;header&gt;
+&lt;h1&gt;�� Agrinho&lt;/h1&gt;
+&lt;p&gt;Sustentabilidade em Ação&lt;/p&gt;
+&lt;/header&gt;
+&lt;section&gt;
+&lt;div class=&quot;card&quot;&gt;
+&lt;h2&gt;O que é o Agrinho?&lt;/h2&gt;
+&lt;p&gt;
+O Agrinho é um projeto educacional que promove sustentabilidade,
+cidadania e conscientização ambiental, aproximando o campo e a cidade.
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;
+&lt;h2&gt;Sustentabilidade&lt;/h2&gt;
+&lt;p&gt;
+Sustentabilidade significa cuidar do planeta utilizando os recursos naturais
+de maneira consciente para garantir um futuro melhor para todos.
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;
+&lt;h2&gt;Saiba Mais&lt;/h2&gt;
+&lt;p&gt;
+Clique no botão abaixo para acessar um vídeo explicativo sobre o projeto Agrinho.
+&lt;/p&gt;
+&lt;button class=&quot;botao&quot; onclick=&quot;mostrarLink()&quot;&gt;
+▶ Mostrar Link do Vídeo
+&lt;/button&gt;
+&lt;div id=&quot;linkVideo&quot;&gt;
+&lt;p&gt;
+Clique no link abaixo para assistir:
+&lt;/p&gt;
+
+&lt;br&gt;
+&lt;a
+href=&quot;https://youtube.com/playlist?list=PLHXXZZu7Z7Yh18QRNt91kmOVGEzNYaZVt&amp;si=rn9y
+XolxB0QlUd1g&quot;
+target=&quot;_blank&quot;&gt;
+https://youtube.com/playlist?list=PLHXXZZu7Z7Yh18QRNt91kmOVGEzNYaZVt&amp;si=rn9yXolxB
+0QlUd1g
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;footer&gt;
+&lt;p&gt;�� Projeto Agrinho 2026 - Sustentabilidade em Ação&lt;/p&gt;
+&lt;/footer&gt;
+&lt;script&gt;
+function mostrarLink() {
+document.getElementById(&quot;linkVideo&quot;).style.display = &quot;block&quot;;
+}
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
